@@ -66,11 +66,11 @@ Parameter-Efficient Adaptation · Representation Steering · Cross-Domain Learni
 ## 📚 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- Visual Instruction Tuning [**[바로가기]**](https://noru-kang.github.io/posts/LLaVA/)
+- InstructBLIP : Towards General-purpose Vision-Language Models with Instruction Tuning [**[바로가기]**](https://noru-kang.github.io/posts/InstructBLIP/)
+- DeCap : Decoding CLIP Latents for Zero-Shot Captioning via Text-Only Training [**[바로가기]**](https://noru-kang.github.io/posts/DeCap/)
+- BLIP-2 : Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models [**[바로가기]**](https://noru-kang.github.io/posts/BLIP-2/)
 - Flamingo: a Visual Language Model for Few-Shot Learning [**[바로가기]**](https://noru-kang.github.io/posts/Flamingo/)
-- BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation [**[바로가기]**](https://noru-kang.github.io/posts/BLIP/)
-- Learning Transferable Visual Models From Natural Language Supervision [**[바로가기]**](https://noru-kang.github.io/posts/CLIP/)
-- SourceFree 논문들 정리 [**[바로가기]**](https://noru-kang.github.io/posts/SourceFree-%EB%85%BC%EB%AC%B8-%EC%A0%95%EB%A6%AC/)
-- SourceFree Basic [**[바로가기]**](https://noru-kang.github.io/posts/SourceFree/)
 
 <!-- BLOG-POST-LIST:END -->
 
