@@ -21,7 +21,7 @@ Generalization & Domain Adaptation · Model Interpretability · Open-World Learn
 Computer Vision · Multimodal Learning
 
 [![Blog](https://img.shields.io/badge/Blog-Noru--Kang.github.io-181717?style=flat-square&logo=githubpages)](https://noru-kang.github.io/)
-[![Email](https://img.shields.io/badge/Email-kangty0527%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kangty0527@gmail.com)
+[![Email](https://img.shields.io/badge/Email-taey.kg%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kangty0527@gmail.com)
 
 </div>
 
